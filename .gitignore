@@ -23,6 +23,9 @@
 *.bcf
 *.blg
 *.run.xml
+*.bbl-SAVE-ERROR
+*.bcf-SAVE-ERROR
+*.bbl-SAVE-ERROR
 
 .vscode/
 *.bak
