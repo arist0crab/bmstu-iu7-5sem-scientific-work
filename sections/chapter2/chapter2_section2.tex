@@ -71,18 +71,23 @@ $B$ изменится с $1..1$ на $1..*$, а со стороны $A$ сох�
 кратность $0..*$. В таблице~\ref{tab:structure-comparison} через $a_1$ и $a_2$
 обозначены два различных объекта из $A$.
 
-\begin{table}[H]
-    \centering
-    \caption{Сравнение структурной организации данных}
-    \label{tab:structure-comparison}
+\begingroup
     \fontsize{12pt}{14.4pt}\selectfont
     \setlength{\tabcolsep}{4pt}
-    \begin{tabular}{|p{0.21\linewidth}|p{0.30\linewidth}|p{0.42\linewidth}|}
+    \setlength{\LTcapwidth}{\linewidth}
+    \newcommand{\structureheader}{%
         \hline
         \centering\bfseries Модель &
         \centering\bfseries Форма представления данных &
         \centering\arraybackslash\bfseries Гибкость структуры при изменении кратности \\
-        \hline
+        \hline}
+    \begin{longtable}{|p{0.21\linewidth}|p{0.30\linewidth}|p{0.42\linewidth}|}
+        \caption{Сравнение структурной организации данных}\label{tab:structure-comparison}\\
+        \structureheader
+        \endfirsthead
+        \multicolumn{3}{@{}l}{Продолжение таблицы~\thetable}\\
+        \structureheader
+        \endhead
         Реляционная & Кортежи с парами идентификаторов &
         В отношении связей снимается требование уникальности
         идентификатора $b$. К уже хранящейся паре $(a_1,b)$ можно
@@ -105,8 +110,8 @@ $B$ изменится с $1..1$ на $1..*$, а со стороны $A$ сох�
         $b$. При добавлении связи с $a_2$ под ним создаётся запись
         с тем же идентификатором \\
         \hline
-    \end{tabular}
-\end{table}
+    \end{longtable}
+\endgroup
 
 \subsubsection{Обработка данных}
 
