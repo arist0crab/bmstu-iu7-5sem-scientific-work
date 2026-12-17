@@ -77,11 +77,11 @@ $B$ изменится с $1..1$ на $1..*$, а со стороны $A$ сох�
     \setlength{\LTcapwidth}{\linewidth}
     \newcommand{\structureheader}{%
         \hline
-        \centering\bfseries Модель &
-        \centering\bfseries Форма представления данных &
-        \centering\arraybackslash\bfseries Гибкость структуры при изменении кратности \\
-        \hline}
-    \begin{longtable}{|p{0.21\linewidth}|p{0.30\linewidth}|p{0.42\linewidth}|}
+        \centeringМодель &
+        \centeringФорма представления данных &
+        \centering\arraybackslashГибкость структуры при изменении кратности \\
+        \hline\hline}
+    \begin{longtable}{|>{\raggedright\arraybackslash}p{0.21\linewidth}|p{0.30\linewidth}|p{\dimexpr0.49\linewidth-6\tabcolsep-4\arrayrulewidth\relax}|}
         \caption{Сравнение структурной организации данных}\label{tab:structure-comparison}\\
         \structureheader
         \endfirsthead
@@ -182,12 +182,12 @@ $B$ изменится с $1..1$ на $1..*$, а со стороны $A$ сох�
     \label{tab:processing-comparison}
     \tabletext
     \setlength{\tabcolsep}{4pt}
-    \begin{tabular}{|p{0.21\linewidth}|p{0.35\linewidth}|p{0.37\linewidth}|}
+    \begin{tabular}{|>{\raggedright\arraybackslash}p{0.21\linewidth}|p{0.35\linewidth}|p{\dimexpr0.44\linewidth-6\tabcolsep-4\arrayrulewidth\relax}|}
         \hline
-        \centering\bfseries Модель &
-        \centering\bfseries Сложность доступа к данным &
-        \centering\arraybackslash\bfseries Профиль нагрузки \\
-        \hline
+        \centeringМодель &
+        \centeringСложность доступа к данным &
+        \centering\arraybackslashПрофиль нагрузки \\
+        \hline\hline
         Реляционная & Для цепочки из $k$ связей выполняется $k-1$
         соединений. Объём промежуточных результатов зависит от числа
         совпавших пар &
@@ -273,12 +273,12 @@ $B$ изменится с $1..1$ на $1..*$, а со стороны $A$ сох�
     \label{tab:integrity-comparison}
     \tabletext
     \setlength{\tabcolsep}{4pt}
-    \begin{tabular}{|p{0.21\linewidth}|p{0.35\linewidth}|p{0.37\linewidth}|}
+    \begin{tabular}{|>{\raggedright\arraybackslash}p{0.21\linewidth}|p{0.35\linewidth}|p{\dimexpr0.44\linewidth-6\tabcolsep-4\arrayrulewidth\relax}|}
         \hline
-        \centering\bfseries Модель &
-        \centering\bfseries Структурная целостность &
-        \centering\arraybackslash\bfseries Семантическая целостность \\
-        \hline
+        \centeringМодель &
+        \centeringСтруктурная целостность &
+        \centering\arraybackslashСемантическая целостность \\
+        \hline\hline
         Реляционная & Пока на удаляемый кортеж ссылаются другие
         кортежи, удаление запрещается либо ссылки устраняются
         по заданному правилу &
@@ -361,12 +361,12 @@ $B$ изменится с $1..1$ на $1..*$, а со стороны $A$ сох�
     \setlength{\tabcolsep}{3pt}
     \begin{tabularx}{\linewidth}{|*{4}{>{\hsize=.98\hsize\raggedright\arraybackslash}X|}>{\hsize=1.08\hsize\raggedright\arraybackslash}X|}
         \hline
-        \centering\bfseries Критерий &
-        \centering\bfseries Реляционная модель &
-        \centering\bfseries Графовая модель &
-        \centering\bfseries Сетевая модель &
-        \centering\arraybackslash\bfseries Иерархическая модель \\
-        \hline
+        \centeringКритерий &
+        \centeringРеляционная модель &
+        \centeringГрафовая модель &
+        \centeringСетевая модель &
+        \centering\arraybackslashИерархическая модель \\
+        \hline\hline
         Форма представления данных &
         Кортежи с парами ключей в отношении связей &
         Вершины и рёбра между ними &

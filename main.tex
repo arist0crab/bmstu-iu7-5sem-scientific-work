@@ -3,11 +3,18 @@
 \usepackage{pdfpages}
 
 \usepackage[colorinlistoftodos,prependcaption,textsize=tiny]{todonotes}
-\counterwithin{table}{section}
+\geometry{right=15mm}
+% Расстояние между базовыми линиями у заголовков — около 18 мм.
+\titlespacing*{\section}{0pt}{0pt}{30pt}
+\titlespacing*{\subsection}{0pt}{30pt}{30pt}
+\setlist[enumerate,1]{labelindent=1.25cm,leftmargin=*,align=left,nosep}
+\setlist[itemize]{label=\textemdash,labelindent=1.25cm,leftmargin=*,align=left,nosep}
 \captionsetup[table]{font=singlespacing,skip=4pt}
 \newcommand{\tabletext}{\setstretch{1}\fontsize{12pt}{14.4pt}\selectfont}
 
 \begin{document}
+\setnowidow[2]
+\setnoclub[2]
 
 \input{sections/title.tex}
 

@@ -5,14 +5,13 @@
 определениями (таблица~\ref{tab:terms}).
 
 \begingroup
-\renewcommand{\thetable}{\arabic{table}}
 \tabletext
 \setlength{\tabcolsep}{5pt}
 \newcommand{\termsheader}{%
     \hline
-    \centering\bfseries Термин &
-    \centering\arraybackslash\bfseries Определение \\
-    \hline}
+    \centeringТермин &
+    \centering\arraybackslashОпределение \\
+    \hline\hline}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{0.29\linewidth}|p{\dimexpr0.71\linewidth-4\tabcolsep-3\arrayrulewidth\relax}|}
     \caption{Термины и определения}\label{tab:terms}\\
     \termsheader
