@@ -25,9 +25,11 @@
 \end{equation}
 компоненты которого определяются следующим образом:
 
-\begin{enumerate}[label=\arabic*)]
+\begin{enumerate}[label=\arabic*),leftmargin=0pt,labelindent=1.25cm,
+    labelwidth=1em,labelsep=.5em,itemindent=!]
     \item $V$ --- конечное множество вершин;
     \item $E$ --- конечное множество рёбер, не пересекающееся с $V$;
+    \pagebreak
     \item $\rho \colon E \to V \times V$ --- отображение, задающее
     направление каждого ребра. Множество $V \times V$ состоит из
     упорядоченных пар вершин. Запись $\rho(e) = (u, v)$ означает,
@@ -67,7 +69,8 @@
 а более сложные выражения строятся из простых с помощью 
 трёх операций~[\ref{src:graph-query}]:
 
-\begin{enumerate}[label=\arabic*)]
+\begin{enumerate}[label=\arabic*),leftmargin=0pt,labelindent=1.25cm,
+    labelwidth=1em,labelsep=.5em,itemindent=!]
     \item конкатенация двух выражений $A$ и $B$ обозначается
     $AB$. Путь соответствует выражению $AB$, если последовательность
     меток его рёбер можно разделить на две части так, что первая
